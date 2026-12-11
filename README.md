@@ -10,7 +10,7 @@ A pygame animation demo for bubble sort, with a tested breadth-first pathfinding
 
 ## Tech stack
 
-Python 3.10+ and pygame.
+Python 3.10+ and pygame-ce (a pygame-compatible distribution).
 
 ## Installation
 

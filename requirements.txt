@@ -1,2 +1,2 @@
-pygame>=2.6.1
+pygame-ce>=2.5.3
 pytest>=8.0
